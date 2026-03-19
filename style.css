@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    color: #fff;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    margin: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    background: #ff7a18;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#preview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 150px);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.photo {
+    width: 150px;
+    height: 200px;
+    background: white;
+    padding: 5px;
+}
